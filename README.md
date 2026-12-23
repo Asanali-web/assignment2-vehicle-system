@@ -68,7 +68,7 @@ java -cp src Main
 
 Program output:
 
-![Program Output](docs/screenshots/output.png)
+![Program Output]([docs/Снимок%20экрана%202026-12-23%20154652.png])
 
 ## E. Reflection
 
