@@ -45,7 +45,8 @@ Each subclass overrides `startEngine()` and `stopEngine()` to print a message fo
 - Default (no modifier) is used for `Driver driver` in `Vehicle` so classes in the same package can access it if needed.
 
 ### UML Diagram
-![UML Diagram](docs/uml-diagram.png)
+<img width="1580" height="778" alt="Снимок экрана 2026-12-23 163213" src="https://github.com/user-attachments/assets/d5bcd96d-1b0d-4dc3-a16e-7863f8650155" />
+
 
 ## C. Instructions to Compile and Run
 
