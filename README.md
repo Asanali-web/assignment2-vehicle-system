@@ -68,7 +68,8 @@ java -cp src Main
 
 Program output:
 
-![Program Output]([docs/screenshots/output.png])
+<img width="1196" height="652" alt="Снимок экрана 2026-12-23 154652" src="https://github.com/user-attachments/assets/fdf78e92-d485-4faf-b53e-4c13878777d1" />
+
 
 ## E. Reflection
 
